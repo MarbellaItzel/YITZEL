@@ -1,0 +1,6 @@
+units cajas <- 10
+units nuevas <- 5
+units total <- cajas + nuevas
+
+report <- "PRUEBA YITZEL"
+report <- total

@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>YITZEL | Lenguaje de programación para inventarios</title>
+  <meta name="description" content="Aprende y programa con YITZEL, un lenguaje educativo para programar operaciones relacionadas con almacenes e inventarios." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#inicio" aria-label="YITZEL, ir al inicio">
+      <svg class="brand-icon" viewBox="0 0 50 50" fill="none" aria-hidden="true"><path d="M25 3 45 14.5v21L25 47 5 35.5v-21L25 3Z" stroke="currentColor" stroke-width="2.5"/><path d="m5.5 15 19.5 11 19.5-11M25 26v20M15 9l20 12M35 9 15 21" stroke="currentColor" stroke-width="2"/></svg>
+      <span class="brand-name">YITZEL <span class="brand-code">&lt;/&gt;</span></span>
+      <span class="brand-description">Lenguaje de Programación<br>para Almacenes e Inventarios</span>
+    </a>
+    <nav class="nav" aria-label="Navegación principal">
+      <a href="#inicio" class="nav-link active" data-page="inicio">Inicio</a>
+      <a href="#aprende" class="nav-link" data-page="aprende"><span aria-hidden="true">▣</span> Aprende</a>
+      <a href="#editor" class="nav-link" data-page="editor"><span aria-hidden="true">&lt;/&gt;</span> Editor</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page active" id="inicio" aria-labelledby="hero-title">
+      <div class="hero">
+        <div class="warehouse" aria-hidden="true">
+          <div class="shelf shelf-left"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+          <div class="shelf shelf-right"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+          <div class="warehouse-floor"></div>
+        </div>
+        <div class="hero-copy">
+          <h1 id="hero-title">Programa el futuro<br>de tus inventarios</h1>
+          <div class="cyan-rule"></div>
+          <p>YITZEL es un lenguaje de programación diseñado para la automatización de almacenes y la gestión de inventarios, que te ayuda a expresar operaciones sobre productos y existencias mediante instrucciones claras.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#aprende"><span aria-hidden="true">▣</span> Comenzar a aprender</a>
+            <a class="btn btn-outline" href="#editor"><span aria-hidden="true">&lt;/&gt;</span> Probar editor</a>
+          </div>
+        </div>
+        <div class="hero-code code-window" aria-label="Ejemplo ilustrativo del editor de YITZEL">
+          <div class="window-bar"><span class="file-tab">♧ &nbsp; inventario.anit <span class="tab-close">×</span></span></div>
+          <div class="code-lines">
+            <div><span class="line-no">1</span><code>units cajas &lt;- 15</code></div>
+            <div><span class="line-no">2</span><code>label producto &lt;- &quot;Laptop&quot;</code></div>
+            <div><span class="line-no">3</span><code></code></div>
+            <div><span class="line-no">4</span><code>check -&gt; ;) cajas &gt; 5 ;) (:</code></div>
+            <div><span class="line-no">5</span><code>    report &lt;- producto</code></div>
+            <div><span class="line-no">6</span><code>    report &lt;- cajas</code></div>
+            <div><span class="line-no">7</span><code>:) otherwise (:</code></div>
+            <div><span class="line-no">8</span><code>    report &lt;- &quot;Sin existencias&quot;</code></div>
+            <div><span class="line-no">9</span><code>:)</code></div>
+          </div>
+          <span class="sample-tag">Ejemplo de sintaxis YITZEL</span>
+        </div>
+      </div>
+
+      <section class="features" aria-labelledby="features-title">
+        <div class="section-heading"><span></span><h2 id="features-title">¿Por qué usar YITZEL?</h2><span></span></div>
+        <div class="feature-grid">
+          <article class="feature-card"><div class="feature-icon" aria-hidden="true"><svg viewBox="0 0 80 80" fill="none"><circle cx="40" cy="18" r="10"/><path d="M35 28 20 47v12M45 27l18 14v18M10 61h25v10H10zM50 60h22v11H50z"/><circle cx="20" cy="48" r="5"/></svg></div><div><h3>Automatización</h3><p>Define y ejecuta operaciones del almacén de forma estructurada y confiable.</p></div></article>
+          <article class="feature-card cyan"><div class="feature-icon" aria-hidden="true"><svg viewBox="0 0 80 80" fill="none"><path d="M30 8h20v18H30zM8 44h25v24H8zM47 44h25v24H47zM40 26v9M20 44v-9h40v9M18 44v8h7v-8M57 44v8h7v-8"/></svg></div><div><h3>Control de inventario</h3><p>Representa cantidades, costos, estados y operaciones con instrucciones del lenguaje.</p></div></article>
+          <article class="feature-card"><div class="feature-icon" aria-hidden="true"><svg viewBox="0 0 80 80" fill="none"><rect x="6" y="9" width="68" height="47" rx="4"/><path d="M28 71h24M40 56v15M17 45V32h10v13M35 45V25h10v20M53 45V18h10v27"/></svg></div><div><h3>Resultados en tiempo real</h3><p>Al conectar el intérprete, consulta los resultados y errores en la consola web.</p></div></article>
+        </div>
+      </section>
+      <section class="workflow" aria-label="Cómo funciona YITZEL">
+        <div class="workflow-title"><h2>¿Cómo funciona?</h2><div class="cyan-rule"></div></div>
+        <div class="workflow-step"><span class="flow-icon">&lt;/&gt;</span><div><h3>Código (.anit)</h3><p>Escribe tu programa en YITZEL.</p></div></div>
+        <span class="arrow">➜</span>
+        <div class="workflow-step"><span class="flow-icon">♨</span><div><h3>Intérprete Java</h3><p>Analiza e interpreta el código con ANTLR4.</p></div></div>
+        <span class="arrow">➜</span>
+        <div class="workflow-step"><span class="flow-icon">&gt;_</span><div><h3>Consola</h3><p>Visualiza los resultados y errores.</p></div></div>
+      </section>
+    </section>
+
+    <section class="page subpage" id="aprende" aria-labelledby="learning-title">
+      <div class="section-intro"><span class="eyebrow">DOCUMENTACIÓN INTERACTIVA</span><h1 id="learning-title">Aprende a programar con <span>YITZEL</span></h1><p>Aprende la sintaxis real de YITZEL con lecciones interactivas y ejemplos basados en tu gramática ANTLR4.</p></div>
+      <div class="learning-layout">
+        <aside class="lesson-list" aria-label="Temas del tutorial">
+          <h2>Ruta de aprendizaje</h2>
+          <button class="lesson active" data-lesson="introduccion">01 · Introducción</button>
+          <button class="lesson" data-lesson="sintaxis">02 · Sintaxis y bloques</button>
+          <button class="lesson" data-lesson="tipos">03 · Tipos de datos</button>
+          <button class="lesson" data-lesson="variables">04 · Variables</button>
+          <button class="lesson" data-lesson="operadores">05 · Operadores</button>
+          <button class="lesson" data-lesson="decisiones">06 · Condicionales</button>
+          <button class="lesson" data-lesson="monitor">07 · Ciclo monitor</button>
+          <button class="lesson" data-lesson="scan">08 · Ciclo scan</button>
+          <button class="lesson" data-lesson="salida">09 · Salida con report</button>
+          <button class="lesson" data-lesson="procesos">10 · Procesos y retorno</button>
+        </aside>
+        <article class="lesson-content">
+          <span class="eyebrow" id="lesson-index">LECCIÓN 01</span>
+          <h2 id="lesson-title">Introducción a YITZEL</h2>
+          <p id="lesson-description"></p>
+          <div id="lesson-detail" class="lesson-detail"></div>
+          <div class="lesson-example">
+            <div class="example-heading"><span>Ejemplo de código</span><span class="muted">programa.anit</span></div>
+            <pre id="lesson-code"></pre>
+          </div>
+          <button class="btn btn-primary" id="try-example">▶ Probar código en el editor</button>
+          <p id="lesson-warning" class="help-note"></p>
+          <div class="lesson-pager"><button id="prev-lesson" class="pager-btn">← Anterior</button><span id="lesson-progress">1 / 10</span><button id="next-lesson" class="pager-btn">Siguiente →</button></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="page subpage" id="editor" aria-labelledby="editor-title"><div class="section-intro"><span class="eyebrow">ENTORNO DE PROGRAMACIÓN</span><h1 id="editor-title">Editor de <span>YITZEL</span></h1><p>Escribe, importa y exporta programas .anit y ejecútalos con el intérprete Java original.</p></div><div class="ide"><div class="ide-toolbar"><span class="editor-file" id="editor-filename">▤ &nbsp; programa.anit</span><div class="editor-actions"><input id="file-input" type="file" accept=".anit,text/plain" hidden /><button id="import-btn">↑ Importar</button><button id="export-btn">↓ Exportar</button><button id="clear-btn">✕ Limpiar</button><button id="run-btn" class="run-btn" title="Ejecutar con el intérprete Java">▶ Ejecutar</button></div></div><div class="editor-extras"><label for="sample-select">Cargar ejemplo:</label><select id="sample-select"><option value="">Selecciona una lección…</option></select><button id="copy-btn" type="button">⧉ Copiar código</button><span class="editor-status" id="editor-status">● Editor listo · API Java local</span></div><div class="editor-body"><label for="code-input" class="sr-only">Código fuente de YITZEL</label><textarea id="code-input" spellcheck="false" placeholder="Escribe aquí un programa válido de YITZEL..."></textarea></div><div class="console-header"><span>⌁ Consola</span><button id="clear-console">Limpiar consola</button></div><pre id="console-output" class="console-output" aria-live="polite"></pre></div></section>
+  </main>
+  <footer>YITZEL · Lenguajes y Autómatas II · Plataforma educativa</footer>
+  <script src="script.js"></script>
+
+</body>
+</html>
